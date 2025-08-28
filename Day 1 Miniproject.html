@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Styles Showcase</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Button 2 styling (internal CSS) */
+        .internal-btn {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .internal-btn:hover {
+            background-color: darkgreen;
+        }
+    </style>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Button Styles Showcase</h1>
+
+    <!-- Inline CSS button -->
+    <button style="background-color: blue; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">
+        Inline CSS Button
+    </button>
+
+    <!-- Internal CSS button -->
+    <button class="internal-btn">
+        Internal CSS Button
+    </button>
+
+    <!-- External CSS button -->
+    <button class="external-btn">
+        External CSS Button
+    </button>
+</body>
+</html>
